@@ -1,0 +1,23 @@
+
+
+spring:
+  datasource:
+    url: jdbc:h2:tcp:localhost/~/h2/lab
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: 5785
+
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  h2:
+    console:
+      enabled: true
+server:
+  port: 7070
